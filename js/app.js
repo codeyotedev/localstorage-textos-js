@@ -27,7 +27,7 @@ function agregarTweet(e) {
     const tweet = document.querySelector('#tweet').value;
 
     // Validación...
-    if(tweet === '') {
+    if(tweet.trim() === '') {
         mostrarError('Un mensaje no puede ir vacio');
         return;
     }
