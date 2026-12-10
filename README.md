@@ -6,7 +6,7 @@ Forma parte de los ejercicios prácticos del curso **JavaScript Moderno: Guía D
 
 ## Demo
 
-[Ver el proyecto en GitHub Pages](https://codeyotedev.github.io/localstorage-textos-js/)
+[Ver el proyecto en GitHub Pages](https://cchanamedev.github.io/localstorage-textos-js/)
 
 ## Vista previa
 
@@ -83,7 +83,7 @@ No se requiere instalar dependencias para ejecutar el proyecto.
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/codeyotedev/localstorage-textos-js.git
+   git clone https://github.com/cchanamedev/localstorage-textos-js.git
    ```
 
 2. Entra en la carpeta:
